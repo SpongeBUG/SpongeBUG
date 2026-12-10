@@ -1,19 +1,13 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Ism Guarte — Full Stack Developer" width="100%" />
-
-<p>
-  <a href="https://www.linkedin.com/in/ism-guarte-9a1055238/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="40" /></a>
-  <a href="https://twitter.com/ism_guarte"><img src="assets/btn-twitter.svg" alt="Twitter" height="40" /></a>
-  <a href="https://instagram.com/hi_im_ism"><img src="assets/btn-instagram.svg" alt="Instagram" height="40" /></a>
-</p>
+<img src="assets/banner.svg" alt="SpongeBUG — Full Stack Developer" width="100%" />
 
 </div>
 
 ## `~/about`
 
 ```typescript
-const ism = {
+const spongeBUG = {
   location: "Philippines",
   role: "Full Stack Developer",
   focus: ["Scalable Web Apps", "MERN Stack", "Cloud Architecture"],
